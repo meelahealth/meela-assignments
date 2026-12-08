@@ -38,7 +38,7 @@ If you do not finish in this time, stop! We can talk about what you did manage t
 
 ## Technology Stack
 
-**Frontend**: Use Solid.js, or pick your preferred framework (your choice)
+**Frontend**: Use Solid.js, React, Svelte or Vue, or whichever framework your prefer. We use Solid.js, but its easy to pickup if you know any one of them.
 
 **Backend**: Feel free to use the provided Rust code in the `/backend` directory - or butcher it and take what you need.
 We do take into account your prior experience with Rust so if you don't have any: do not worry, we will adapt our
