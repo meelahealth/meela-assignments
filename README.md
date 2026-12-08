@@ -12,16 +12,15 @@ submission to return to. And that is the crux of this task.
 ## Objective
 
 Build a _simple_ client intake form system that supports **partial form submission** with the ability to resume later.
-Like, really simple. Proof-of-concept level. Don't worry about edge-cases or validation. Visit [our
-site](https://app.meelahealth.com) and cherry pick a small amount of different questions that make up your form.
+Like, really simple. Proof-of-concept level. Visit [our site](https://app.meelahealth.com) and cherry pick a small amount of different questions that make up your form.
 
-**The main goal**: A user should be able to fill out part of a form, save their progress, and return later to continue
+**The main goal**: A user should be able to fill out part of a form, and return later to continue
 where they left off.
 
 Dos:
 
 1. **Fork our repo!**
-2. **Multi-step form** at least 3 questions.
+2. **Multi-step form** at least 3 questions, at least one of which should be an free text input with appropriate validation.
 3. **Save progress** - user can save and exit at any point - this can happen automatically, using a timer, or a button.
    All are fine.
 4. **Resume capability** - user can return and continue from where they left off
@@ -31,8 +30,7 @@ Dos:
 Don'ts:
 
 1. **No auth required** - having a UUID in a URL is super-good enough!
-2. **No versioning required** - don't worry about handling form schema changes.
-3. **No i18n!** - overkill!
+2. **No i18n!** - overkill!
 
 **Time Estimate:** spend _max_ 4-6 hours, please.
 
@@ -40,16 +38,15 @@ If you do not finish in this time, stop! We can talk about what you did manage t
 
 ## Technology Stack
 
-**Frontend**: Use React or Solid.js (your choice)
+**Frontend**: Use Solid.js, or pick your preferred framework (your choice)
 
 **Backend**: Feel free to use the provided Rust code in the `/backend` directory - or butcher it and take what you need.
 We do take into account your prior experience with Rust so if you don't have any: do not worry, we will adapt our
 evaluation accordingly.
 
-**Database**: Must use a database (relational or NoSQL - your choice really and then you might have to make some other
-choices than what has been made in the `/backend` directory)
+**Database**: Must use a database, preferably relational. If you pick a NoSql database, please motivate why that made sense for you.
 
-**API**: GraphQL or REST (your choice)
+**API**: Prefer simple REST, or pick something else, but then please motivate why that made sense for you.
 
 **Requirements**:
 
